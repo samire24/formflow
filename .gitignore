@@ -1,0 +1,12 @@
+# secrets
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# noise
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
